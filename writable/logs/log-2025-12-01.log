@@ -1,0 +1,124 @@
+ERROR - 2025-12-01 09:24:36 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'transport'. SQLSTATE: 28000, code: 18456 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(514): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', NULL, false)
+#3 C:\xampp\htdocs\code\system\Model.php(925): CodeIgniter\Database\SQLSRV\Builder->countAll()
+#4 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(140): CodeIgniter\Model->__call('countAll', Array)
+#5 C:\xampp\htdocs\code\app\Controllers\Api\DashboardApiController.php(28): App\Models\TransportRouteModel->getRouteStatistics()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\DashboardApiController->getStats()
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\DashboardApiController))
+#8 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-01 09:24:36 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'transport'. SQLSTATE: 28000, code: 18456 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT "tr"."Id...', Array, false)
+#3 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(62): CodeIgniter\Database\SQLSRV\Builder->get()
+#4 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(32): App\Models\TransportRouteModel->getActiveRoutesWithDetails()
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->index()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+ERROR - 2025-12-01 09:24:36 --> RouteAPI Error: Unable to connect to the database.
+Main connection [SQLSRV]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'transport'. SQLSTATE: 28000, code: 18456
+ERROR - 2025-12-01 09:24:46 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'transport'. SQLSTATE: 28000, code: 18456 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(514): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', NULL, false)
+#3 C:\xampp\htdocs\code\system\Model.php(925): CodeIgniter\Database\SQLSRV\Builder->countAll()
+#4 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(140): CodeIgniter\Model->__call('countAll', Array)
+#5 C:\xampp\htdocs\code\app\Controllers\Api\DashboardApiController.php(28): App\Models\TransportRouteModel->getRouteStatistics()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\DashboardApiController->getStats()
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\DashboardApiController))
+#8 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-01 09:24:46 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'transport'. SQLSTATE: 28000, code: 18456 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT "tr"."Id...', Array, false)
+#3 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(62): CodeIgniter\Database\SQLSRV\Builder->get()
+#4 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(32): App\Models\TransportRouteModel->getActiveRoutesWithDetails()
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->index()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+ERROR - 2025-12-01 09:24:46 --> RouteAPI Error: Unable to connect to the database.
+Main connection [SQLSRV]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'transport'. SQLSTATE: 28000, code: 18456
+ERROR - 2025-12-01 09:24:49 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'transport'. SQLSTATE: 28000, code: 18456 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT "tr"."Id...', Array, false)
+#3 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(62): CodeIgniter\Database\SQLSRV\Builder->get()
+#4 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(32): App\Models\TransportRouteModel->getActiveRoutesWithDetails()
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->index()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+ERROR - 2025-12-01 09:24:49 --> RouteAPI Error: Unable to connect to the database.
+Main connection [SQLSRV]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'transport'. SQLSTATE: 28000, code: 18456
+ERROR - 2025-12-01 09:24:49 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'transport'. SQLSTATE: 28000, code: 18456 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(514): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', NULL, false)
+#3 C:\xampp\htdocs\code\system\Model.php(925): CodeIgniter\Database\SQLSRV\Builder->countAll()
+#4 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(140): CodeIgniter\Model->__call('countAll', Array)
+#5 C:\xampp\htdocs\code\app\Controllers\Api\DashboardApiController.php(28): App\Models\TransportRouteModel->getRouteStatistics()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\DashboardApiController->getStats()
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\DashboardApiController))
+#8 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-01 10:57:08 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'transport'. SQLSTATE: 28000, code: 18456 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(514): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', NULL, false)
+#3 C:\xampp\htdocs\code\system\Model.php(925): CodeIgniter\Database\SQLSRV\Builder->countAll()
+#4 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(140): CodeIgniter\Model->__call('countAll', Array)
+#5 C:\xampp\htdocs\code\app\Controllers\Api\DashboardApiController.php(28): App\Models\TransportRouteModel->getRouteStatistics()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\DashboardApiController->getStats()
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\DashboardApiController))
+#8 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-01 10:57:08 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'transport'. SQLSTATE: 28000, code: 18456 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT "tr"."Id...', Array, false)
+#3 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(62): CodeIgniter\Database\SQLSRV\Builder->get()
+#4 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(32): App\Models\TransportRouteModel->getActiveRoutesWithDetails()
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->index()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+ERROR - 2025-12-01 10:57:08 --> RouteAPI Error: Unable to connect to the database.
+Main connection [SQLSRV]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'transport'. SQLSTATE: 28000, code: 18456

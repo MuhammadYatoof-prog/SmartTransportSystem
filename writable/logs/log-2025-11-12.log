@@ -1,0 +1,70 @@
+ERROR - 2025-11-12 08:15:35 --> Error connecting to the database: ErrorException: mysqli::real_connect(): php_network_getaddresses: getaddrinfo for 10.1.2.21,42233 failed: No such host is known.  in C:\xampp\htdocs\code\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'mysqli::real_co...', 'C:\\xampp\\htdocs...', 201)
+#1 C:\xampp\htdocs\code\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('10.1.2.21,42233', 'transport', Object(SensitiveParameterValue), 'UOGIS', 42233, '', 0)
+#2 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#3 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#4 C:\xampp\htdocs\code\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tblTran...', Array, false)
+#5 C:\xampp\htdocs\code\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#6 C:\xampp\htdocs\code\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#7 C:\xampp\htdocs\code\app\Models\TransportVehicleModel.php(71): CodeIgniter\BaseModel->findAll()
+#8 C:\xampp\htdocs\code\app\Controllers\Api\VehicleApiController.php(25): App\Models\TransportVehicleModel->getVehiclesWithRoutes()
+#9 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\VehicleApiController->index()
+#10 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\VehicleApiController))
+#11 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#13 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 {main}
+
+Next mysqli_sql_exception: php_network_getaddresses: getaddrinfo for 10.1.2.21,42233 failed: No such host is known.  in C:\xampp\htdocs\code\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('10.1.2.21,42233', 'transport', Object(SensitiveParameterValue), 'UOGIS', 42233, '', 0)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\code\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tblTran...', Array, false)
+#4 C:\xampp\htdocs\code\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\code\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\xampp\htdocs\code\app\Models\TransportVehicleModel.php(71): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\code\app\Controllers\Api\VehicleApiController.php(25): App\Models\TransportVehicleModel->getVehiclesWithRoutes()
+#8 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\VehicleApiController->index()
+#9 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\VehicleApiController))
+#10 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: php_network_getaddresses: getaddrinfo for 10.1.2.21,42233 failed: No such host is known.  in C:\xampp\htdocs\code\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tblTran...', Array, false)
+#3 C:\xampp\htdocs\code\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\code\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\code\app\Models\TransportVehicleModel.php(71): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\code\app\Controllers\Api\VehicleApiController.php(25): App\Models\TransportVehicleModel->getVehiclesWithRoutes()
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\VehicleApiController->index()
+#8 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\VehicleApiController))
+#9 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+CRITICAL - 2025-11-12 10:39:00 --> CodeIgniter\Exceptions\CriticalError: The required PHP extension "sqlsrv" is not loaded. Install and enable it to use "SQLSRV" driver.
+[Method: GET, Route: api/vehicles]
+in SYSTEMPATH\Database\Database.php on line 182.
+ 1 SYSTEMPATH\Database\Database.php(59): CodeIgniter\Database\Database->checkDbExtension('SQLSRV')
+ 2 SYSTEMPATH\Database\Config.php(82): CodeIgniter\Database\Database->load([...], 'default')
+ 3 SYSTEMPATH\Model.php(155): CodeIgniter\Database\Config::connect('default')
+ 4 APPPATH\Controllers\Api\VehicleApiController.php(14): CodeIgniter\Model->__construct()
+ 5 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Api\VehicleApiController->__construct()
+ 6 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-11-12 10:42:28 --> DB Status check failed: The required PHP extension "sqlsrv" is not loaded. Install and enable it to use "SQLSRV" driver.
+ERROR - 2025-11-12 10:57:28 --> DB Status check failed: The required PHP extension "sqlsrv" is not loaded. Install and enable it to use "SQLSRV" driver.
+ERROR - 2025-11-12 10:57:34 --> DB Status check failed: The required PHP extension "sqlsrv" is not loaded. Install and enable it to use "SQLSRV" driver.
+ERROR - 2025-11-12 11:02:04 --> DB Status check failed: The required PHP extension "sqlsrv" is not loaded. Install and enable it to use "SQLSRV" driver.

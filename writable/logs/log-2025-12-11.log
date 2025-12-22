@@ -1,0 +1,540 @@
+CRITICAL - 2025-12-11 03:46:01 --> ErrorException: Maximum execution time of 30 seconds exceeded
+[Method: GET, Route: api/dashboard/stats]
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 497.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+ERROR - 2025-12-11 03:46:02 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#3 C:\xampp\htdocs\code\system\Model.php(286): CodeIgniter\Database\SQLSRV\Builder->get()
+#4 C:\xampp\htdocs\code\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\code\app\Controllers\Api\DriverApiController.php(20): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\DriverApiController->index()
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\DriverApiController))
+#8 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-11 03:46:05 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.fuel_entries'.
+ERROR - 2025-12-11 03:47:06 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.drivers'.
+ERROR - 2025-12-11 03:47:24 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.fuel_entries'.
+ERROR - 2025-12-11 03:48:15 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(514): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', NULL, false)
+#3 C:\xampp\htdocs\code\system\Model.php(925): CodeIgniter\Database\SQLSRV\Builder->countAll()
+#4 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(144): CodeIgniter\Model->__call('countAll', Array)
+#5 C:\xampp\htdocs\code\app\Controllers\Api\DashboardApiController.php(28): App\Models\TransportRouteModel->getRouteStatistics()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\DashboardApiController->getStats()
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\DashboardApiController))
+#8 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-11 05:36:30 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT "tr"."Id...', Array, false)
+#3 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(66): CodeIgniter\Database\SQLSRV\Builder->get()
+#4 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(32): App\Models\TransportRouteModel->getActiveRoutesWithDetails()
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->index()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+ERROR - 2025-12-11 05:36:30 --> RouteAPI Error: Unable to connect to the database.
+Main connection [SQLSRV]: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258
+ERROR - 2025-12-11 05:36:41 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.drivers'.
+ERROR - 2025-12-11 05:36:41 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.drivers'.
+ERROR - 2025-12-11 05:37:00 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.drivers'.
+ERROR - 2025-12-11 05:37:00 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.drivers'.
+ERROR - 2025-12-11 05:37:04 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.drivers'.
+ERROR - 2025-12-11 05:37:04 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.drivers'.
+ERROR - 2025-12-11 05:37:40 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.drivers'.
+ERROR - 2025-12-11 05:37:40 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.drivers'.
+ERROR - 2025-12-11 05:37:51 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.drivers'.
+ERROR - 2025-12-11 05:37:51 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.drivers'.
+ERROR - 2025-12-11 05:38:12 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.drivers'.
+ERROR - 2025-12-11 05:38:12 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.drivers'.
+ERROR - 2025-12-11 05:41:27 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(514): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', NULL, false)
+#3 C:\xampp\htdocs\code\system\Model.php(925): CodeIgniter\Database\SQLSRV\Builder->countAll()
+#4 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(178): CodeIgniter\Model->__call('countAll', Array)
+#5 C:\xampp\htdocs\code\app\Controllers\Api\DashboardApiController.php(28): App\Models\TransportRouteModel->getRouteStatistics()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\DashboardApiController->getStats()
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\DashboardApiController))
+#8 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-11 05:41:27 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(46): CodeIgniter\Database\BaseConnection->query('SELECT 1 FROM d...')
+#3 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(32): App\Models\TransportRouteModel->getActiveRoutesWithDetails()
+#4 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->index()
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+ERROR - 2025-12-11 05:41:30 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(46): CodeIgniter\Database\BaseConnection->query('SELECT 1 FROM d...')
+#3 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(32): App\Models\TransportRouteModel->getActiveRoutesWithDetails()
+#4 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->index()
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#8 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#9 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#10 {main}
+ERROR - 2025-12-11 05:41:41 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 05:41:41 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+CRITICAL - 2025-12-11 05:41:42 --> ErrorException: Maximum execution time of 30 seconds exceeded
+[Method: GET, Route: api/routes]
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 497.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+ERROR - 2025-12-11 05:42:04 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#3 C:\xampp\htdocs\code\system\Model.php(286): CodeIgniter\Database\SQLSRV\Builder->get()
+#4 C:\xampp\htdocs\code\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\xampp\htdocs\code\app\Controllers\Api\DriverApiController.php(20): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\DriverApiController->index()
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\DriverApiController))
+#8 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-11 05:42:04 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(514): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', NULL, false)
+#3 C:\xampp\htdocs\code\system\Model.php(925): CodeIgniter\Database\SQLSRV\Builder->countAll()
+#4 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(178): CodeIgniter\Model->__call('countAll', Array)
+#5 C:\xampp\htdocs\code\app\Controllers\Api\DashboardApiController.php(28): App\Models\TransportRouteModel->getRouteStatistics()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\DashboardApiController->getStats()
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\DashboardApiController))
+#8 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-11 05:43:30 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.drivers'.
+ERROR - 2025-12-11 05:43:36 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.drivers'.
+ERROR - 2025-12-11 05:57:55 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '1'.
+ERROR - 2025-12-11 05:57:55 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 05:57:55 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 06:03:00 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.drivers'.
+ERROR - 2025-12-11 06:03:36 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.drivers'.
+ERROR - 2025-12-11 06:05:57 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.drivers'.
+ERROR - 2025-12-11 06:10:04 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '1'.
+ERROR - 2025-12-11 06:10:04 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 06:10:04 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 06:24:10 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '1'.
+ERROR - 2025-12-11 06:24:10 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 06:24:10 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 06:24:13 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '1'.
+ERROR - 2025-12-11 06:24:13 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 06:24:13 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 06:34:29 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SELECT [TABLE_N...')
+#3 C:\xampp\htdocs\code\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 C:\xampp\htdocs\code\app\Controllers\Api\DriverApiController.php(22): CodeIgniter\Database\BaseConnection->tableExists('drivers')
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\DriverApiController->index()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\DriverApiController))
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+ERROR - 2025-12-11 06:34:29 --> DriverAPI Error: Unable to connect to the database.
+Main connection [SQLSRV]: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258
+ERROR - 2025-12-11 06:41:36 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.drivers'.
+ERROR - 2025-12-11 06:44:51 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '1'.
+ERROR - 2025-12-11 06:44:51 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 06:44:51 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 06:44:52 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '1'.
+ERROR - 2025-12-11 06:44:52 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 06:44:52 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 06:45:38 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '1'.
+ERROR - 2025-12-11 06:45:38 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 06:45:38 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 06:46:23 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '1'.
+ERROR - 2025-12-11 06:46:23 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 06:46:23 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 06:51:07 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SELECT [TABLE_N...')
+#3 C:\xampp\htdocs\code\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 C:\xampp\htdocs\code\app\Controllers\Api\DriverApiController.php(22): CodeIgniter\Database\BaseConnection->tableExists('drivers')
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\DriverApiController->index()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\DriverApiController))
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+ERROR - 2025-12-11 06:51:07 --> DriverAPI Error: Unable to connect to the database.
+Main connection [SQLSRV]: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258
+ERROR - 2025-12-11 06:51:28 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(514): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', NULL, false)
+#3 C:\xampp\htdocs\code\system\Model.php(925): CodeIgniter\Database\SQLSRV\Builder->countAll()
+#4 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(178): CodeIgniter\Model->__call('countAll', Array)
+#5 C:\xampp\htdocs\code\app\Controllers\Api\DashboardApiController.php(28): App\Models\TransportRouteModel->getRouteStatistics()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\DashboardApiController->getStats()
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\DashboardApiController))
+#8 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-11 06:51:55 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: Timeout error [258].  SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]Unable to complete login process due to delay in prelogin response SQLSTATE: 08001, code: 258 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(514): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', NULL, false)
+#3 C:\xampp\htdocs\code\system\Model.php(925): CodeIgniter\Database\SQLSRV\Builder->countAll()
+#4 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(178): CodeIgniter\Model->__call('countAll', Array)
+#5 C:\xampp\htdocs\code\app\Controllers\Api\DashboardApiController.php(28): App\Models\TransportRouteModel->getRouteStatistics()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\DashboardApiController->getStats()
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\DashboardApiController))
+#8 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-12-11 06:52:15 --> ErrorException: Maximum execution time of 30 seconds exceeded
+[Method: DELETE, Route: api/drivers/1]
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 132.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+ERROR - 2025-12-11 06:52:28 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#3 C:\xampp\htdocs\code\system\Model.php(210): CodeIgniter\Database\SQLSRV\Builder->get()
+#4 C:\xampp\htdocs\code\system\BaseModel.php(611): CodeIgniter\Model->doFind(true, '2')
+#5 C:\xampp\htdocs\code\app\Controllers\Api\DriverApiController.php(149): CodeIgniter\BaseModel->find('2')
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\DriverApiController->update('2')
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\DriverApiController))
+#8 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-11 06:55:34 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(514): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', NULL, false)
+#3 C:\xampp\htdocs\code\system\Model.php(925): CodeIgniter\Database\SQLSRV\Builder->countAll()
+#4 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(178): CodeIgniter\Model->__call('countAll', Array)
+#5 C:\xampp\htdocs\code\app\Controllers\Api\DashboardApiController.php(28): App\Models\TransportRouteModel->getRouteStatistics()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\DashboardApiController->getStats()
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\DashboardApiController))
+#8 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-11 07:16:37 --> VehicleAPI Create Error: Undefined array key "vehicle_name"
+ERROR - 2025-12-11 07:32:59 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '1'.
+ERROR - 2025-12-11 07:32:59 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:32:59 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:33:00 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '1'.
+ERROR - 2025-12-11 07:33:00 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:33:00 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:33:04 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '1'.
+ERROR - 2025-12-11 07:33:04 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:33:04 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:33:07 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '1'.
+ERROR - 2025-12-11 07:33:07 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:33:07 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:33:10 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '1'.
+ERROR - 2025-12-11 07:33:10 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:33:10 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:33:10 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '1'.
+ERROR - 2025-12-11 07:33:10 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:33:10 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:33:37 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '1'.
+ERROR - 2025-12-11 07:33:37 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:33:37 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:34:50 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '1'.
+ERROR - 2025-12-11 07:34:50 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:34:50 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:34:55 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '1'.
+ERROR - 2025-12-11 07:34:55 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:34:55 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:34:58 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '1'.
+ERROR - 2025-12-11 07:34:58 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:34:58 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:35:02 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '1'.
+ERROR - 2025-12-11 07:35:02 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:35:02 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:35:11 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Incorrect syntax near '1'.
+ERROR - 2025-12-11 07:35:11 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:35:11 --> RouteAPI Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:47:54 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:47:54 --> getActiveRoutesWithDetails Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:47:59 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:47:59 --> getActiveRoutesWithDetails Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:48:03 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:48:03 --> getActiveRoutesWithDetails Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:48:11 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:48:11 --> getActiveRoutesWithDetails Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:48:30 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:48:30 --> getActiveRoutesWithDetails Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:48:40 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:48:40 --> getActiveRoutesWithDetails Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:48:41 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:48:41 --> getActiveRoutesWithDetails Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:48:45 --> Driver update exception: No validation rules for the placeholder: "id". You must set the validation rules for the field. See <https://codeigniter4.github.io/userguide/libraries/validation.html#validation-placeholders>.
+ERROR - 2025-12-11 07:49:11 --> Driver update exception: No validation rules for the placeholder: "id". You must set the validation rules for the field. See <https://codeigniter4.github.io/userguide/libraries/validation.html#validation-placeholders>.
+ERROR - 2025-12-11 07:49:28 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.fuel_entries'.
+ERROR - 2025-12-11 07:49:32 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.fuel_entries'.
+ERROR - 2025-12-11 07:50:07 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:50:07 --> getActiveRoutesWithDetails Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:55:22 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:55:22 --> getActiveRoutesWithDetails Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:55:29 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:55:29 --> getActiveRoutesWithDetails Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:55:41 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:55:41 --> getActiveRoutesWithDetails Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:56:14 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:56:14 --> getActiveRoutesWithDetails Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:56:36 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:56:36 --> getActiveRoutesWithDetails Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:56:51 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:56:51 --> getActiveRoutesWithDetails Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:57:37 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 07:57:37 --> getActiveRoutesWithDetails Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 08:01:46 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 08:01:46 --> getActiveRoutesWithDetails Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 08:01:46 --> RouteAPI Error: Route query failed: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'. at C:\xampp\htdocs\code\app\Models\TransportRouteModel.php:96
+ERROR - 2025-12-11 08:01:55 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 08:01:55 --> getActiveRoutesWithDetails Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'.
+ERROR - 2025-12-11 08:01:55 --> RouteAPI Error: Route query failed: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'DriverId'. at C:\xampp\htdocs\code\app\Models\TransportRouteModel.php:96
+ERROR - 2025-12-11 08:18:28 --> VehicleAPI Create - Insert failed: {"Status":"The Status field must be one of: 0,1."}
+ERROR - 2025-12-11 08:18:37 --> VehicleAPI Create - Insert failed: {"Status":"The Status field must be one of: 0,1."}
+ERROR - 2025-12-11 08:18:51 --> VehicleAPI Create - Insert failed: {"Status":"The Status field must be one of: 0,1."}
+ERROR - 2025-12-11 08:19:01 --> VehicleAPI Create - Insert failed: {"Status":"The Status field must be one of: 0,1."}
+ERROR - 2025-12-11 08:25:40 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'FuelConsumptionPerKm'.
+ERROR - 2025-12-11 08:25:40 --> VehicleAPI Create Exception: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'FuelConsumptionPerKm'.
+ERROR - 2025-12-11 08:26:05 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'FuelConsumptionPerKm'.
+ERROR - 2025-12-11 08:26:05 --> VehicleAPI Create Exception: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid column name 'FuelConsumptionPerKm'.
+CRITICAL - 2025-12-11 08:47:01 --> ErrorException: Maximum execution time of 30 seconds exceeded
+[Method: GET, Route: api/routes]
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 497.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-12-11 08:47:16 --> ErrorException: Maximum execution time of 30 seconds exceeded
+[Method: GET, Route: api/routes]
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 497.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-12-11 08:47:31 --> ErrorException: Maximum execution time of 30 seconds exceeded
+[Method: GET, Route: api/routes]
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 497.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-12-11 08:48:08 --> ErrorException: Maximum execution time of 30 seconds exceeded
+[Method: GET, Route: api/routes]
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 497.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-12-11 08:48:45 --> ErrorException: Maximum execution time of 30 seconds exceeded
+[Method: GET, Route: api/routes]
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 497.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+ERROR - 2025-12-11 08:58:06 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT "tr"."Id...', Array, false)
+#3 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(65): CodeIgniter\Database\SQLSRV\Builder->get()
+#4 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(32): App\Models\TransportRouteModel->getActiveRoutesWithDetails()
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->index()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+ERROR - 2025-12-11 08:58:06 --> getActiveRoutesWithDetails Error: Unable to connect to the database.
+Main connection [SQLSRV]: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258
+ERROR - 2025-12-11 08:58:09 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(514): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', NULL, false)
+#3 C:\xampp\htdocs\code\system\Model.php(925): CodeIgniter\Database\SQLSRV\Builder->countAll()
+#4 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(169): CodeIgniter\Model->__call('countAll', Array)
+#5 C:\xampp\htdocs\code\app\Controllers\Api\DashboardApiController.php(28): App\Models\TransportRouteModel->getRouteStatistics()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\DashboardApiController->getStats()
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\DashboardApiController))
+#8 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-12-11 09:01:48 --> ErrorException: Maximum execution time of 30 seconds exceeded
+[Method: GET, Route: api/routes]
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 497.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+ERROR - 2025-12-11 09:22:54 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'GTS Chowk To UOG Gate2' to data type int.
+ERROR - 2025-12-11 09:22:54 --> RouteAPI Update Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'GTS Chowk To UOG Gate2' to data type int.
+ERROR - 2025-12-11 09:28:20 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'GTS Chowk To UOG Gate2' to data type int.
+ERROR - 2025-12-11 09:28:20 --> RouteAPI Update Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'GTS Chowk To UOG Gate2' to data type int. Trace: #0 C:\xampp\htdocs\code\system\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE "UOGIS"....', Array, false)
+#1 C:\xampp\htdocs\code\system\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+#2 C:\xampp\htdocs\code\system\BaseModel.php(1025): CodeIgniter\Model->doUpdate(Array, Array)
+#3 C:\xampp\htdocs\code\system\Model.php(860): CodeIgniter\BaseModel->update(Array, Array)
+#4 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(287): CodeIgniter\Model->update('2', Array)
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->update('2')
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+ERROR - 2025-12-11 09:28:34 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'GTS Chowk To UOG Gate2' to data type int.
+ERROR - 2025-12-11 09:28:34 --> RouteAPI Update Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'GTS Chowk To UOG Gate2' to data type int. Trace: #0 C:\xampp\htdocs\code\system\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE "UOGIS"....', Array, false)
+#1 C:\xampp\htdocs\code\system\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+#2 C:\xampp\htdocs\code\system\BaseModel.php(1025): CodeIgniter\Model->doUpdate(Array, Array)
+#3 C:\xampp\htdocs\code\system\Model.php(860): CodeIgniter\BaseModel->update(Array, Array)
+#4 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(287): CodeIgniter\Model->update('2', Array)
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->update('2')
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+ERROR - 2025-12-11 09:34:45 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#3 C:\xampp\htdocs\code\system\Model.php(210): CodeIgniter\Database\SQLSRV\Builder->get()
+#4 C:\xampp\htdocs\code\system\BaseModel.php(611): CodeIgniter\Model->doFind(true, '2')
+#5 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(248): CodeIgniter\BaseModel->find('2')
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->update('2')
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#8 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-11 09:34:45 --> RouteAPI Update Error: Unable to connect to the database.
+Main connection [SQLSRV]: [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: The wait operation timed out.
+ SQLSTATE: 08001, code: 258
+[Microsoft][ODBC Driver 17 for SQL Server]Login timeout expired SQLSTATE: HYT00, code: 0
+[Microsoft][ODBC Driver 17 for SQL Server]A network-related or instance-specific error has occurred while establishing a connection to SQL Server. Server is not found or not accessible. Check if instance name is correct and if SQL Server is configured to allow remote connections. For more information see SQL Server Books Online. SQLSTATE: 08001, code: 258 Trace: #0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#1 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM "...', Array, false)
+#2 C:\xampp\htdocs\code\system\Model.php(210): CodeIgniter\Database\SQLSRV\Builder->get()
+#3 C:\xampp\htdocs\code\system\BaseModel.php(611): CodeIgniter\Model->doFind(true, '2')
+#4 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(248): CodeIgniter\BaseModel->find('2')
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->update('2')
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+ERROR - 2025-12-11 10:30:39 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.tblTransportRouteDetails'.
+ERROR - 2025-12-11 10:30:39 --> Failed to update route stops: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.tblTransportRouteDetails'.
+ERROR - 2025-12-11 10:31:27 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.tblTransportRouteDetails'.
+ERROR - 2025-12-11 10:31:27 --> Failed to update route stops: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.tblTransportRouteDetails'.
+CRITICAL - 2025-12-11 10:31:59 --> ErrorException: Maximum execution time of 30 seconds exceeded
+[Method: GET, Route: api/routes]
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 497.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+ERROR - 2025-12-11 10:32:45 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.fuel_entries'.
+ERROR - 2025-12-11 10:33:22 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.fuel_entries'.
+ERROR - 2025-12-11 10:34:27 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.fuel_entries'.

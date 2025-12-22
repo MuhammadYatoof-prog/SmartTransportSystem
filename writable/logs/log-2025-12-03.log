@@ -1,0 +1,267 @@
+ERROR - 2025-12-03 03:17:07 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'transport'. SQLSTATE: 28000, code: 18456 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(514): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', NULL, false)
+#3 C:\xampp\htdocs\code\system\Model.php(925): CodeIgniter\Database\SQLSRV\Builder->countAll()
+#4 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(140): CodeIgniter\Model->__call('countAll', Array)
+#5 C:\xampp\htdocs\code\app\Controllers\Api\DashboardApiController.php(28): App\Models\TransportRouteModel->getRouteStatistics()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\DashboardApiController->getStats()
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\DashboardApiController))
+#8 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-03 03:17:08 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'transport'. SQLSTATE: 28000, code: 18456 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(514): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', NULL, false)
+#3 C:\xampp\htdocs\code\system\Model.php(925): CodeIgniter\Database\SQLSRV\Builder->countAll()
+#4 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(140): CodeIgniter\Model->__call('countAll', Array)
+#5 C:\xampp\htdocs\code\app\Controllers\Api\DashboardApiController.php(28): App\Models\TransportRouteModel->getRouteStatistics()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\DashboardApiController->getStats()
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\DashboardApiController))
+#8 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-03 03:17:22 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'transport'. SQLSTATE: 28000, code: 18456 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(514): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', NULL, false)
+#3 C:\xampp\htdocs\code\system\Model.php(925): CodeIgniter\Database\SQLSRV\Builder->countAll()
+#4 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(140): CodeIgniter\Model->__call('countAll', Array)
+#5 C:\xampp\htdocs\code\app\Controllers\Api\DashboardApiController.php(28): App\Models\TransportRouteModel->getRouteStatistics()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\DashboardApiController->getStats()
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\DashboardApiController))
+#8 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+ERROR - 2025-12-03 03:17:22 --> Error connecting to the database: CodeIgniter\Database\Exceptions\DatabaseException: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'transport'. SQLSTATE: 28000, code: 18456 in C:\xampp\htdocs\code\system\Database\SQLSRV\Connection.php:145
+Stack trace:
+#0 C:\xampp\htdocs\code\system\Database\BaseConnection.php(419): CodeIgniter\Database\SQLSRV\Connection->connect(false)
+#1 C:\xampp\htdocs\code\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT "tr"."Id...', Array, false)
+#3 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(62): CodeIgniter\Database\SQLSRV\Builder->get()
+#4 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(32): App\Models\TransportRouteModel->getActiveRoutesWithDetails()
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->index()
+#6 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#7 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+ERROR - 2025-12-03 03:17:22 --> RouteAPI Error: Unable to connect to the database.
+Main connection [SQLSRV]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Login failed for user 'transport'. SQLSTATE: 28000, code: 18456
+ERROR - 2025-12-03 03:20:08 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:20:08 --> RouteAPI Show Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:20:08 --> RouteAPI Show Stack Trace: #0 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT "tr"."Id...', Array, false)
+#1 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(92): CodeIgniter\Database\SQLSRV\Builder->get()
+#2 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(84): App\Models\TransportRouteModel->getRouteWithStations('api')
+#3 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->show('api', 'buses')
+#4 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#7 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#8 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#9 {main}
+ERROR - 2025-12-03 03:21:05 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:21:05 --> RouteAPI Show Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:21:05 --> RouteAPI Show Stack Trace: #0 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT "tr"."Id...', Array, false)
+#1 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(92): CodeIgniter\Database\SQLSRV\Builder->get()
+#2 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(84): App\Models\TransportRouteModel->getRouteWithStations('api')
+#3 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->show('api', 'vehicles')
+#4 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#7 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#8 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#9 {main}
+ERROR - 2025-12-03 03:21:27 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:21:27 --> RouteAPI Show Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:21:27 --> RouteAPI Show Stack Trace: #0 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT "tr"."Id...', Array, false)
+#1 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(92): CodeIgniter\Database\SQLSRV\Builder->get()
+#2 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(84): App\Models\TransportRouteModel->getRouteWithStations('api')
+#3 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->show('api', 'stations')
+#4 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#7 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#8 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#9 {main}
+ERROR - 2025-12-03 03:21:57 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:21:57 --> RouteAPI Show Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:21:57 --> RouteAPI Show Stack Trace: #0 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT "tr"."Id...', Array, false)
+#1 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(92): CodeIgniter\Database\SQLSRV\Builder->get()
+#2 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(84): App\Models\TransportRouteModel->getRouteWithStations('api')
+#3 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->show('api', 'timeslots')
+#4 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#7 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#8 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#9 {main}
+ERROR - 2025-12-03 03:22:18 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:22:18 --> RouteAPI Show Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:22:18 --> RouteAPI Show Stack Trace: #0 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT "tr"."Id...', Array, false)
+#1 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(92): CodeIgniter\Database\SQLSRV\Builder->get()
+#2 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(84): App\Models\TransportRouteModel->getRouteWithStations('api')
+#3 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->show('api', 'zones')
+#4 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#7 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#8 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#9 {main}
+ERROR - 2025-12-03 03:36:44 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:36:44 --> RouteAPI Show Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:36:44 --> RouteAPI Show Stack Trace: #0 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT "tr"."Id...', Array, false)
+#1 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(92): CodeIgniter\Database\SQLSRV\Builder->get()
+#2 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(84): App\Models\TransportRouteModel->getRouteWithStations('api')
+#3 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->show('api', 'zones')
+#4 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#7 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#8 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#9 {main}
+ERROR - 2025-12-03 03:37:19 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:37:19 --> RouteAPI Show Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:37:19 --> RouteAPI Show Stack Trace: #0 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT "tr"."Id...', Array, false)
+#1 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(92): CodeIgniter\Database\SQLSRV\Builder->get()
+#2 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(84): App\Models\TransportRouteModel->getRouteWithStations('api')
+#3 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->show('api', 'zones')
+#4 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#7 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#8 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#9 {main}
+ERROR - 2025-12-03 03:37:45 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:37:45 --> RouteAPI Show Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:37:45 --> RouteAPI Show Stack Trace: #0 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT "tr"."Id...', Array, false)
+#1 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(92): CodeIgniter\Database\SQLSRV\Builder->get()
+#2 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(84): App\Models\TransportRouteModel->getRouteWithStations('api')
+#3 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->show('api', 'zones')
+#4 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#7 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#8 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#9 {main}
+ERROR - 2025-12-03 03:38:54 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:38:54 --> RouteAPI Show Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:38:54 --> RouteAPI Show Stack Trace: #0 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT "tr"."Id...', Array, false)
+#1 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(92): CodeIgniter\Database\SQLSRV\Builder->get()
+#2 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(84): App\Models\TransportRouteModel->getRouteWithStations('api')
+#3 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->show('api', 'zones')
+#4 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#7 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#8 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#9 {main}
+ERROR - 2025-12-03 03:39:05 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.drivers'.
+ERROR - 2025-12-03 03:39:06 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.fuel_entries'.
+ERROR - 2025-12-03 03:39:43 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.drivers'.
+ERROR - 2025-12-03 03:39:44 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.fuel_entries'.
+ERROR - 2025-12-03 03:40:41 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:40:41 --> RouteAPI Show Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:40:41 --> RouteAPI Show Stack Trace: #0 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT "tr"."Id...', Array, false)
+#1 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(92): CodeIgniter\Database\SQLSRV\Builder->get()
+#2 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(84): App\Models\TransportRouteModel->getRouteWithStations('api')
+#3 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->show('api', 'timeslots')
+#4 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#7 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#8 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#9 {main}
+ERROR - 2025-12-03 03:40:47 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:40:47 --> RouteAPI Show Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:40:47 --> RouteAPI Show Stack Trace: #0 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT "tr"."Id...', Array, false)
+#1 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(92): CodeIgniter\Database\SQLSRV\Builder->get()
+#2 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(84): App\Models\TransportRouteModel->getRouteWithStations('api')
+#3 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->show('api', 'timeslots')
+#4 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#7 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#8 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#9 {main}
+ERROR - 2025-12-03 03:44:25 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:44:25 --> RouteAPI Show Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:44:25 --> RouteAPI Show Stack Trace: #0 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT "tr"."Id...', Array, false)
+#1 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(92): CodeIgniter\Database\SQLSRV\Builder->get()
+#2 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(84): App\Models\TransportRouteModel->getRouteWithStations('api')
+#3 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->show('api', 'timeslots')
+#4 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#7 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#8 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#9 {main}
+ERROR - 2025-12-03 03:44:33 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:44:33 --> RouteAPI Show Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:44:33 --> RouteAPI Show Stack Trace: #0 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT "tr"."Id...', Array, false)
+#1 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(92): CodeIgniter\Database\SQLSRV\Builder->get()
+#2 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(84): App\Models\TransportRouteModel->getRouteWithStations('api')
+#3 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->show('api', 'zones')
+#4 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#7 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#8 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#9 {main}
+ERROR - 2025-12-03 03:44:54 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:44:54 --> RouteAPI Show Error: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Conversion failed when converting the varchar value 'api' to data type int.
+ERROR - 2025-12-03 03:44:54 --> RouteAPI Show Stack Trace: #0 C:\xampp\htdocs\code\system\Database\SQLSRV\Builder.php(656): CodeIgniter\Database\BaseConnection->query('SELECT "tr"."Id...', Array, false)
+#1 C:\xampp\htdocs\code\app\Models\TransportRouteModel.php(92): CodeIgniter\Database\SQLSRV\Builder->get()
+#2 C:\xampp\htdocs\code\app\Controllers\Api\RouteApiController.php(84): App\Models\TransportRouteModel->getRouteWithStations('api')
+#3 C:\xampp\htdocs\code\system\CodeIgniter.php(933): App\Controllers\Api\RouteApiController->show('api', 'vehicles')
+#4 C:\xampp\htdocs\code\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\RouteApiController))
+#5 C:\xampp\htdocs\code\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#6 C:\xampp\htdocs\code\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#7 C:\xampp\htdocs\code\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#8 C:\xampp\htdocs\code\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#9 {main}
+ERROR - 2025-12-03 03:49:16 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.drivers'.
+ERROR - 2025-12-03 03:49:34 --> [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Invalid object name 'UOGIS.dbo.fuel_entries'.
+CRITICAL - 2025-12-03 04:49:13 --> ErrorException: Maximum execution time of 30 seconds exceeded
+[Method: GET, Route: api/routes]
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 497.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-12-03 04:50:08 --> ErrorException: Maximum execution time of 30 seconds exceeded
+[Method: GET, Route: api/routes]
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 497.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-12-03 05:16:44 --> ErrorException: Maximum execution time of 30 seconds exceeded
+[Method: GET, Route: api/routes]
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 497.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-12-03 05:17:21 --> ErrorException: Maximum execution time of 30 seconds exceeded
+[Method: GET, Route: api/routes]
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 497.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-12-03 05:18:19 --> ErrorException: Maximum execution time of 30 seconds exceeded
+[Method: GET, Route: api/routes]
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 497.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-12-03 05:19:41 --> ErrorException: Maximum execution time of 30 seconds exceeded
+[Method: GET, Route: api/routes]
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 497.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-12-03 05:21:35 --> ErrorException: Maximum execution time of 30 seconds exceeded
+[Method: GET, Route: api/routes]
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 497.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-12-03 06:21:52 --> ErrorException: Maximum execution time of 30 seconds exceeded
+[Method: GET, Route: api/routes]
+in SYSTEMPATH\Database\SQLSRV\Connection.php on line 497.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
