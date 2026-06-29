@@ -9,28 +9,18 @@
 </div>
 
 <div class="row mb-3">
-    <div class="col-md-4">
+    <div class="col-md-6">
         <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#fuelModal">
             <i class="fas fa-plus"></i> Add Fuel Entry
         </button>
-        <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#monthlyReportModal">
+        <!-- <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#monthlyReportModal">
             <i class="fas fa-file-pdf"></i> Monthly Report
-        </button>
+        </button> -->
     </div>
-    <div class="col-md-4">
-        <div class="input-group">
-            <select class="form-select" id="fuel-filter">
-                <option value="">All Buses</option>
-            </select>
-            <button class="btn btn-outline-secondary" type="button">
-                <i class="fas fa-filter"></i>
-            </button>
-        </div>
-    </div>
-    <div class="col-md-4 text-end">
-        <button class="btn btn-info" onclick="estimateFuelForRoute()">
+    <div class="col-md-6 text-end">
+        <!-- <button class="btn btn-info" onclick="estimateFuelForRoute()">
             <i class="fas fa-calculator"></i> Estimate Fuel
-        </button>
+        </button> -->
     </div>
 </div>
 
@@ -104,7 +94,7 @@
                 <form id="fuelForm">
                     <?= csrf_field() ?>
                     <div class="mb-3">
-                        <label class="form-label">Bus</label>
+                        <label class="form-label">Bus *</label>
                         <select class="form-select" name="bus_id" id="fuel-bus-select" required>
                             <option value="">Select Bus</option>
                         </select>
@@ -125,26 +115,55 @@
                         </div>
                     </div>
                     <div class="mb-3">
-                        <label class="form-label">Date</label>
+                        <label class="form-label">Date *</label>
                         <input type="date" class="form-control" name="date" required>
                     </div>
                     <div class="row">
                         <div class="col-md-6">
                             <div class="mb-3">
-                                <label class="form-label">Quantity (Liters)</label>
+                                <label class="form-label">Quantity (Liters) *</label>
                                 <input type="number" step="0.01" class="form-control" name="quantity" id="fuel-quantity" required>
                             </div>
                         </div>
                         <div class="col-md-6">
                             <div class="mb-3">
-                                <label class="form-label">Cost (Rs.)</label>
+                                <label class="form-label">Cost (Rs.) *</label>
                                 <input type="number" step="0.01" class="form-control" name="cost" required>
                             </div>
                         </div>
                     </div>
-                    <div class="mb-3">
-                        <label class="form-label">Odometer Reading</label>
-                        <input type="number" class="form-control" name="odometer">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label class="form-label">Odometer Reading</label>
+                                <input type="number" class="form-control" name="odometer" placeholder="Optional">
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label class="form-label">Fuel Type</label>
+                                <select class="form-select" name="fuel_type">
+                                    <option value="diesel">Diesel</option>
+                                    <option value="petrol">Petrol</option>
+                                    <option value="cng">CNG</option>
+                                    <option value="electric">Electric</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label class="form-label">Fuel Station</label>
+                                <input type="text" class="form-control" name="station" placeholder="Optional">
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="mb-3">
+                                <label class="form-label">Attendant Name</label>
+                                <input type="text" class="form-control" name="attendant" placeholder="Optional">
+                            </div>
+                        </div>
                     </div>
                 </form>
             </div>
@@ -219,8 +238,93 @@ $(document).ready(function() {
     // Load fuel data
     loadFuelData();
     
-    // Set current month in report modal
-    $('select[name="month"]').val(<?= date('n') ?>);
+    // Set current date in form
+    $('input[name="date"]').val(new Date().toISOString().split('T')[0]);
+    
+    // Set current month in report modal (commented out)
+    // $('select[name="month"]').val(new Date().getMonth() + 1);
+    
+    // Setup fuel estimation (commented out)
+    // setupFuelEstimation();
 });
+
+// Setup fuel estimation functionality (commented out)
+/*
+function setupFuelEstimation() {
+    $('#fuel-route-select, #fuel-bus-select').on('change', function() {
+        const routeId = $('#fuel-route-select').val();
+        const busId = $('#fuel-bus-select').val();
+        
+        if (routeId && busId) {
+            estimateFuelConsumption(routeId, busId);
+        } else {
+            $('#fuel-estimation-box').hide();
+        }
+    });
+}
+
+// Estimate fuel consumption for selected route and bus (commented out)
+function estimateFuelConsumption(routeId, busId) {
+    fetch(`${API_CONFIG.baseUrl}api/fuel/estimate?route_id=${routeId}&bus_id=${busId}`)
+        .then(response => response.json())
+        .then(result => {
+            if (result.status === 'success' && result.data) {
+                const data = result.data;
+                $('#est-distance').text(data.route_distance_km || 0);
+                $('#est-consumption-rate').text(data.vehicle_consumption_per_km || 0);
+                $('#est-fuel').text(data.estimated_fuel_liters || 0);
+                $('#fuel-estimation-box').show();
+                
+                // Auto-fill quantity if not already filled
+                const quantityField = $('#fuel-quantity');
+                if (!quantityField.val() && data.estimated_fuel_liters) {
+                    quantityField.val(data.estimated_fuel_liters);
+                }
+            } else {
+                $('#fuel-estimation-box').hide();
+            }
+        })
+        .catch(error => {
+            console.error('Error estimating fuel:', error);
+            $('#fuel-estimation-box').hide();
+        });
+}
+*/
+
+// Generate monthly report (commented out)
+/*
+function generateMonthlyReport() {
+    const busId = $('#report-bus-select').val();
+    const month = $('#monthlyReportForm select[name="month"]').val();
+    const year = $('#monthlyReportForm input[name="year"]').val();
+    
+    if (!busId) {
+        showAlert('Please select a bus', 'warning');
+        return;
+    }
+    
+    window.open(`${API_CONFIG.baseUrl}api/fuel/monthly-report/${busId}?year=${year}&month=${month}`, '_blank');
+}
+*/
+
+// Filter fuel table
+function filterFuelTable() {
+    const busId = $('#fuel-filter').val();
+    const rows = $('#fuel-table tbody tr');
+    
+    rows.each(function() {
+        const row = $(this);
+        const rowBusId = row.data('bus-id');
+        
+        if (!busId || rowBusId == busId) {
+            row.show();
+        } else {
+            row.hide();
+        }
+    });
+}
+
+// Setup filter
+$('#fuel-filter').on('change', filterFuelTable);
 </script>
 <?= $this->endSection() ?>

@@ -4,14 +4,17 @@ namespace App\Controllers\Api;
 
 use App\Controllers\BaseController;
 use App\Models\DriverModel;
+use App\Models\TransportActionLogModel;
 
 class DriverApiController extends BaseController
 {
     protected $driverModel;
+    protected $actionLogModel;
 
     public function __construct()
     {
         $this->driverModel = new DriverModel();
+        $this->actionLogModel = new TransportActionLogModel();
     }
 
     public function index()
@@ -120,6 +123,20 @@ class DriverApiController extends BaseController
             }
 
             $driver = $this->driverModel->find($id);
+
+            // Log the action
+            $driverName = $driver['name'] ?? $driver['driver_name'] ?? 'Unknown';
+            $driverId = $driver['driver_id'] ?? $driver['id'] ?? $id;
+            $this->actionLogModel->logDriverAction(
+                "New driver \"{$driverName}\" added to system",
+                $id,
+                $driverId,
+                [
+                    'driver_name' => $driverName,
+                    'driver_id' => $driverId,
+                    'license_no' => $driver['license_no'] ?? null
+                ]
+            );
 
             return $this->response->setStatusCode(201)->setJSON([
                 'status'  => 'success',

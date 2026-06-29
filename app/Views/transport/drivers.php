@@ -137,24 +137,6 @@
                                 </select>
                             </div>
                         </div>
-                        <div class="col-md-4">
-                            <div class="mb-3">
-                                <label class="form-label">Assign Bus</label>
-                                <select class="form-select" name="assigned_bus_id" id="driver-bus-select">
-                                    <option value="">Select Bus</option>
-                                    <!-- Buses loaded dynamically -->
-                                </select>
-                            </div>
-                        </div>
-                        <div class="col-md-4">
-                            <div class="mb-3">
-                                <label class="form-label">Assign Route</label>
-                                <select class="form-select" name="assigned_route_id" id="driver-route-select">
-                                    <option value="">Select Route</option>
-                                    <!-- Routes loaded dynamically -->
-                                </select>
-                            </div>
-                        </div>
                     </div>
                 </form>
             </div>

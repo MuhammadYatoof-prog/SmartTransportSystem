@@ -73,8 +73,17 @@ class FuelModel extends Model
                 $distance = $data['data']['odometer'] - $previousEntry['odometer'];
                 if ($distance > 0) {
                     $data['data']['efficiency'] = round($distance / $data['data']['quantity'], 2);
+                } else {
+                    // Default efficiency if no distance change
+                    $data['data']['efficiency'] = 12.5; // Default km/L
                 }
+            } else {
+                // Default efficiency for first entry
+                $data['data']['efficiency'] = 12.5; // Default km/L
             }
+        } else {
+            // Default efficiency if odometer or quantity is missing
+            $data['data']['efficiency'] = 12.5; // Default km/L
         }
         
         return $data;
@@ -85,7 +94,15 @@ class FuelModel extends Model
      */
     public function getFuelEntriesForBus($busId, $limit = null)
     {
-        $builder = $this->where('bus_id', $busId)->orderBy('date', 'DESC');
+        $builder = $this->select('
+            id, date, bus_id, bus_plate, quantity, 
+            cost, odometer, efficiency,
+            fuel_type, station, attendant,
+            route_id, estimated_consumption,
+            created_at, updated_at
+        ')
+        ->where('bus_id', $busId)
+        ->orderBy('date', 'DESC');
         
         if ($limit) {
             $builder->limit($limit);
@@ -103,7 +120,7 @@ class FuelModel extends Model
             COUNT(*) as total_entries,
             SUM(quantity) as total_quantity,
             SUM(cost) as total_cost,
-            AVG(efficiency) as avg_efficiency,
+            COALESCE(AVG(CASE WHEN efficiency > 0 THEN efficiency ELSE 12.5 END), 12.5) as avg_efficiency,
             AVG(cost/quantity) as avg_cost_per_liter
         ');
         
@@ -115,7 +132,16 @@ class FuelModel extends Model
             $builder->where('date <=', $endDate);
         }
         
-        return $builder->first();
+        $result = $builder->first();
+        
+        // Ensure no null values
+        if ($result) {
+            $result['avg_efficiency'] = $result['avg_efficiency'] ?: 12.5;
+            $result['total_quantity'] = $result['total_quantity'] ?: 0;
+            $result['total_cost'] = $result['total_cost'] ?: 0;
+        }
+        
+        return $result;
     }
 
     /**
@@ -169,8 +195,8 @@ class FuelModel extends Model
         $avgEfficiency = $this->selectAvg('efficiency')->first()['efficiency'] ?? 10;
         $threshold = $avgEfficiency * 0.7; // 30% below average
         
-        return $this->select('fuel_entries.*, buses.plate_number, buses.model')
-                   ->join('buses', 'buses.id = fuel_entries.bus_id')
+        return $this->select('fuel_entries.*, tblTransportVehicles.VehicleNo as plate_number, tblTransportVehicles.VehicleName as model')
+                   ->join('tblTransportVehicles', 'tblTransportVehicles.Id = fuel_entries.bus_id')
                    ->where('fuel_entries.efficiency <', $threshold)
                    ->where('fuel_entries.efficiency >', 0)
                    ->where('fuel_entries.date >=', date('Y-m-d', strtotime('-30 days')))

@@ -46,8 +46,8 @@ class CreateFuelEntriesTable extends Migration
                 'null' => true,
             ],
             'fuel_type' => [
-                'type' => 'ENUM',
-                'constraint' => ['diesel', 'petrol', 'cng', 'electric'],
+                'type' => 'VARCHAR',
+                'constraint' => 20,
                 'default' => 'diesel',
             ],
             'station' => [
@@ -73,7 +73,7 @@ class CreateFuelEntriesTable extends Migration
         $this->forge->addKey('id', true);
         $this->forge->addKey('bus_id');
         $this->forge->addKey('date');
-        $this->forge->addForeignKey('bus_id', 'buses', 'id', 'CASCADE', 'CASCADE');
+        $this->forge->addForeignKey('bus_id', 'tblTransportVehicles', 'Id', 'CASCADE', 'CASCADE');
         $this->forge->createTable('fuel_entries');
     }
 

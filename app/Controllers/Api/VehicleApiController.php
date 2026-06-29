@@ -4,14 +4,17 @@ namespace App\Controllers\Api;
 
 use App\Controllers\BaseController;
 use App\Models\TransportVehicleModel;
+use App\Models\TransportActionLogModel;
 
 class VehicleApiController extends BaseController
 {
     protected $vehicleModel;
+    protected $actionLogModel;
 
     public function __construct()
     {
         $this->vehicleModel = new TransportVehicleModel();
+        $this->actionLogModel = new TransportActionLogModel();
     }
 
     /**
@@ -155,6 +158,18 @@ class VehicleApiController extends BaseController
 
             // Get created vehicle
             $createdVehicle = $this->vehicleModel->find($vehicleId);
+
+            // Log the action
+            $this->actionLogModel->logBusAction(
+                "New bus \"{$createdVehicle['VehicleNo']}\" added to fleet",
+                $vehicleId,
+                $createdVehicle['VehicleNo'],
+                [
+                    'vehicle_name' => $createdVehicle['VehicleName'],
+                    'vehicle_no' => $createdVehicle['VehicleNo'],
+                    'capacity' => $createdVehicle['Capacity']
+                ]
+            );
 
             return $this->response->setStatusCode(201)->setJSON([
                 'status' => 'success',
@@ -433,15 +448,15 @@ class VehicleApiController extends BaseController
             'capacity' => $vehicle['Capacity'] ?? null,
             'year' => $vehicle['Model'] ?? null,
             'status' => isset($vehicle['Status']) && (int) $vehicle['Status'] === 1 ? 'active' : 'inactive',
-            'fuelType' => null,
-            'fuelConsumptionPerKm' => $vehicle['FuelConsumptionPerKm'] ?? null,
+            'fuelType' => 'diesel', // Default fuel type instead of null
+            'fuelConsumptionPerKm' => $vehicle['FuelConsumptionPerKm'] ?? 0.15, // Default consumption
             'assignedRoute' => $vehicle['RouteName'] ?? null,
             'assignedDriver' => !empty($vehicle['DriverCode']) ? 'Driver-' . $vehicle['DriverCode'] : null,
             'lastMaintenance' => null,
             'nextMaintenance' => null,
             'mileage' => null,
             'fuelEfficiency' => null,
-            'condition' => null
+            'condition' => 'good' // Default condition
         ];
     }
 }

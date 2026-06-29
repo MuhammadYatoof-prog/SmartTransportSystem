@@ -248,7 +248,7 @@
                             <small class="text-muted">Real-time simulation of bus movement on this route</small>
                         </div>
                         <div class="col-md-6 text-end">
-                            <div class="btn-group" role="group">
+                            <!-- <div class="btn-group" role="group">
                                 <button class="btn btn-success btn-sm" onclick="startRouteViewTracking()" id="view-start-btn">
                                     <i class="fas fa-play"></i> Start
                                 </button>
@@ -258,7 +258,7 @@
                                 <button class="btn btn-danger btn-sm" onclick="stopRouteViewTracking()" id="view-stop-btn" disabled>
                                     <i class="fas fa-stop"></i> Stop
                                 </button>
-                            </div>
+                            </div> -->
                             <span class="badge bg-secondary ms-2" id="view-tracking-status">Stopped</span>
                             <span class="badge bg-info ms-1" id="view-current-speed">0 km/h</span>
                         </div>

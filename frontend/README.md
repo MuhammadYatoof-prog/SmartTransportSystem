@@ -37,7 +37,7 @@ A comprehensive web-based admin panel for managing university transport operatio
 - Fuel consumption tracking with detailed analytics
 - Cost analysis and reporting with efficiency metrics
 - Real-time efficiency monitoring (km/L calculations)
-- Theft detection alerts and unusual consumption patterns
+
 - Monthly consumption statistics and trends
 - Multi-fuel type support (diesel, petrol, CNG)
 

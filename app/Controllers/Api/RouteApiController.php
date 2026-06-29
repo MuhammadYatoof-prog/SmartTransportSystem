@@ -7,6 +7,7 @@ use App\Models\TransportRouteModel;
 use App\Models\TransportVehicleModel;
 use App\Models\TransportTimeSlotModel;
 use App\Models\TransportStationModel;
+use App\Models\TransportActionLogModel;
 
 class RouteApiController extends BaseController
 {
@@ -14,6 +15,7 @@ class RouteApiController extends BaseController
     protected $vehicleModel;
     protected $timeSlotModel;
     protected $stationModel;
+    protected $actionLogModel;
 
     public function __construct()
     {
@@ -21,6 +23,7 @@ class RouteApiController extends BaseController
         $this->vehicleModel = new TransportVehicleModel();
         $this->timeSlotModel = new TransportTimeSlotModel();
         $this->stationModel = new TransportStationModel();
+        $this->actionLogModel = new TransportActionLogModel();
     }
 
     /**
@@ -239,6 +242,19 @@ class RouteApiController extends BaseController
 
             // Get created route
             $createdRoute = $this->routeModel->getRouteWithStations($routeId);
+
+            // Log the action
+            $routeCode = 'R-' . str_pad($createdRoute['Id'], 3, '0', STR_PAD_LEFT);
+            $this->actionLogModel->logRouteAction(
+                "New route \"{$createdRoute['RouteName']}\" created",
+                $routeId,
+                $routeCode,
+                [
+                    'route_name' => $createdRoute['RouteName'],
+                    'route_code' => $routeCode,
+                    'stops_count' => count($createdRoute['stations'] ?? [])
+                ]
+            );
 
             return $this->response->setStatusCode(201)->setJSON([
                 'status' => 'success',
